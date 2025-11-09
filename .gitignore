@@ -1,0 +1,31 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset artifacts
+dataset/
+
+# Model checkpoints
+models/
+*.pth
+*.pt
+
+# Generated results
+*.pkl
+cv_results_*.json
+inference_results.json
+
+# Documents unrelated to code
+*.pdf
+resume.tex
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
